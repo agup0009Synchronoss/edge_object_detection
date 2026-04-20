@@ -1,10 +1,28 @@
+# Data & datasets
 data/
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
-.env
 *.egg-info/
 dist/
 build/
 .venv/
 venv/
+.env
+
+# Model weights & large binaries
+*.ckpt
+*.tar
+*.pkl
+
+# Generated outputs
+outputs/
+logs.txt
+
+# Out-of-scope modules
+mobileCLIP/
+
+# Proprietary data
+coverage_map/VZ_TAG_FREQUENCY.csv
